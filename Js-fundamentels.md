@@ -14,6 +14,7 @@ Dit stukje code definieert een functie genaamd sum. Deze sum heeft twee paramete
 In Javascript moet je een return statement meegeven, anders krijg je undefined terug. Ook zorgt het return statement ervoor dat je de functie stopt en sluit.
 
 
+
 ***
 
 

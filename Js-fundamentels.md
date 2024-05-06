@@ -15,3 +15,9 @@ In Javascript moet je een return statement meegeven, anders krijg je undefined t
 
 
 ***
+
+
+Strings
+
+
+***

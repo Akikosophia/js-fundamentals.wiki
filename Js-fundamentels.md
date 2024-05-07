@@ -56,6 +56,16 @@ Het geeft de uppercase terug
 
 Bij deze methode geef je de de haakjes of parentheses () mee anders word de actie niet uitgevoerd
 
+Gebruik de console.log om problemen mee om te lossen.
+
+function sum(a, b) {
+    console.log(a);
+    console.log(a + b);
+    return a + b;
+}
+
+// Sample usage
+sum(1, 3);
 
 ***
 

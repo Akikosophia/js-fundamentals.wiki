@@ -21,7 +21,9 @@ In Javascript moet je een return statement meegeven, anders krijg je undefined t
 Strings
 
 Door enkele of dubbele aanhalingstekens te gebruiken kun je een string maken in Javascript.
-Er zit geen verschil in de aanhalingstekens
+Er zit geen verschil in de aanhalingstekens.
+
+Dit is het voorbeeld: 
 
 "This is a string";
 'This is another string!'
@@ -38,20 +40,18 @@ Dit zijn er 5
 let text = "Hello World";
 text.length; // 11
 
-En dit zijn 11 tekens (de spatie word hier ook meegeteld).
+Dit zijn 11 tekens de spatie word hier ook meegeteld.
 
 ***
 
 Basic String methods
 
 .toLowerCase()
-
 "BLUE".toLowerCase(); // "blue";
 
 Het geeft blue in lowercase terug
 
 .toUpperCase()
-
 Het geeft de uppercase terug
 
 Bij deze methode geef je de de haakjes of parentheses () mee anders word de actie niet uitgevoerd
